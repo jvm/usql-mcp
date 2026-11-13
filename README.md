@@ -501,7 +501,7 @@ Debug logging follows the namespace in `DEBUG=usql-mcp:*`.
 
 ### Architecture
 
-See [`AGENTS.md`](./AGENTS.md) for coding agents guidelines and architecture documentation.
+See [`AGENTS.md`](./AGENTS.md) for coding agent guidelines and [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) for architecture documentation.
 
 **Key components**:
 - **Tools** (`src/tools/`) - MCP tool implementations
