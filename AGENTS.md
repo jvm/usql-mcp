@@ -101,7 +101,7 @@ usql-mcp/
 ├── tsconfig.json
 ├── .npmrc
 ├── README.md
-└── CLAUDE.md (this file)
+└── AGENTS.md (this file)
 ```
 
 ## MCP Capabilities Implemented

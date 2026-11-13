@@ -501,7 +501,7 @@ Debug logging follows the namespace in `DEBUG=usql-mcp:*`.
 
 ### Architecture
 
-See [`CLAUDE.md`](./CLAUDE.md) for coding agents guidelines and architecture documentation.
+See [`AGENTS.md`](./AGENTS.md) for coding agents guidelines and architecture documentation.
 
 **Key components**:
 - **Tools** (`src/tools/`) - MCP tool implementations
@@ -536,7 +536,7 @@ npm test -- integration
 
 ## Contributing
 
-See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for contributor guidelines and [`CLAUDE.md`](./CLAUDE.md) for coding agents guidelines. Open an issue before large changes so we can keep the tooling lean and aligned with the MCP ecosystem.
+See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for contributor guidelines and [`AGENTS.md`](./AGENTS.md) for coding agents guidelines. Open an issue before large changes so we can keep the tooling lean and aligned with the MCP ecosystem.
 
 ## License
 
